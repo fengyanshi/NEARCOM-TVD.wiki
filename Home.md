@@ -1,1 +1,1 @@
-<meta http-equiv="refresh" content="0; url=./WIKI/_build/html/index.html" />
+https://fengyanshi.github.io/NEARCOM-TVD/WIKI/_build/html/index.html
